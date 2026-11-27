@@ -1,6 +1,12 @@
+**CHICKEN BROTHERS · PROYECTO 4**
+
 # La movilidad urbana y el tráfico inteligente
 
 ## Fase 4 · Informe de evaluación del dashboard en React
+
+**Tema:** Transporte, ciudades inteligentes y sostenibilidad urbana  
+**Fecha:** 26 de noviembre de 2026  
+**Integrantes:** Edgar Antonio Perez Flores y Julio Cesar Paredes Arceo
 
 El indicador principal fue el elemento más fácil de reconocer (4,6/5). La principal dificultad estuvo en el uso del color (3,0/5). Cuatro de las cinco personas propusieron cambiar la paleta o el contraste.
 
