@@ -165,24 +165,93 @@ Dos personas solicitaron una vista horaria aunque la serie ya ofrece esa agrupac
 
 ### 8. Estructura del proyecto y repositorio
 
-| Ubicación | Contenido del proyecto |
-| --- | --- |
-| src/ | Dashboard en React, componentes, filtros, mapa y presentación. |
-| server/ y db/ | API, conexión a PostgreSQL y estructura de los datos. |
-| scripts/ | Carga, preparación y verificación de indicadores. |
-| public/ | Recursos del sitio, incluida la cartografía. |
-| docs/ y design/ | Informes de las fases, evidencias y diseño. |
-| tests/ | Comprobaciones automatizadas. |
+[Repositorio en GitHub](https://github.com/EdgarAntonioPerezFlores/Movilidad-Urbana)
 
-## Arquitectura y conclusión
+[Dashboard publicado](https://movilidad-urbana-six.vercel.app/)
+
+```text
+Movilidad-Urbana/
+├── .devcontainer/
+│   └── devcontainer.json
+├── .env.example
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── .gitignore
+├── README.md
+├── db/
+│   └── 001_initial.sql
+├── design/
+│   ├── Cuadricula.pdf
+│   ├── Cuadricula.png
+│   ├── Wireframe.pdf
+│   └── Wireframe.png
+├── docs/
+│   ├── Conexion_React_PostgreSQL.md
+│   ├── Fase_1_Chicken_Brothers.md
+│   ├── Fase_1_Chicken_Brothers.pdf
+│   ├── Fase_2_Diseno_Dashboard.md
+│   ├── Fase_2_Diseno_Dashboard.pdf
+│   ├── Fase_3_Implementacion.md
+│   ├── Fase_3_Implementacion.pdf
+│   ├── Fase_4_Enlaces_de_evaluacion.md
+│   ├── Fase_4_Enlaces_de_evaluacion.pdf
+│   ├── Fase_4_Informe_de_evaluacion.md
+│   ├── Fase_4_Informe_de_evaluacion.pdf
+│   └── evidencias/
+│       ├── dashboard-actual-comparaciones.png
+│       ├── dashboard-actual-superior.png
+│       ├── dashboard-actual-tabla.png
+│       ├── dashboard-antes-inferior.png
+│       └── dashboard-antes-superior.png
+├── index.html
+├── package-lock.json
+├── package.json
+├── public/
+│   └── data/
+│       ├── README.md
+│       └── taxi-zones.geojson
+```
+
+## 8. Estructura del proyecto (continuación)
+
+```text
+├── scripts/
+│   ├── build-zones.py
+│   ├── import.js
+│   ├── migrate.js
+│   ├── normalize.js
+│   ├── refresh.js
+│   ├── verify-dashboard.js
+│   └── zones.js
+├── server/
+│   ├── app.js
+│   ├── db.js
+│   ├── index.js
+│   └── queries.js
+├── src/
+│   ├── App.jsx
+│   ├── components/
+│   │   ├── ChartPanel.jsx
+│   │   ├── Coverage.jsx
+│   │   ├── Filters.jsx
+│   │   ├── KpiCards.jsx
+│   │   └── ZoneMap.jsx
+│   ├── hooks/
+│   │   └── useDashboard.js
+│   ├── lib/
+│   │   └── format.js
+│   ├── main.jsx
+│   └── style.css
+├── tests/
+│   ├── geography.test.js
+│   └── integration.test.js
+└── vite.config.js
+```
+
+src/ contiene el dashboard en React. server/ atiende las consultas y db/ define el esquema de PostgreSQL. El README.md reúne las instrucciones de ejecución y los enlaces a las fases.
 
 En Codespaces, PostgreSQL gestiona los viajes y los agregados utilizados por el servidor. Para publicar el tablero en Vercel, el equipo exportó los indicadores agregados. Así se pueden consultar enero, febrero, marzo y abril de 2018 sin alojar allí los archivos completos de viajes.
-
-[Explorar el dashboard](https://movilidad-urbana-six.vercel.app/)
-
-[Consultar el formulario](https://docs.google.com/forms/d/e/1FAIpQLSeF_ntNPLcCcXEOLbV2O6e-yxdOhMMuyzSO0q47Kv_Phj6TJg/viewform)
-
-[Repositorio del proyecto](https://github.com/EdgarAntonioPerezFlores/Movilidad-Urbana)
 
 ### 9. Conclusión
 
